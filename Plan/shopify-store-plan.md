@@ -11,16 +11,18 @@ _Last updated: 26 December 2026. Prices aur rules isi date ke aas-paas check kiy
 - **Timeline:** Lagbhag 8 hafte, part-time kaam maan kar.
 - **Sabse bada risk:** Compliance. Crochet soft toys par BIS rules lagte hain aur 100+ saal purani cheezon par antiquities law. Dono ko launch se pehle clear karna hai (Section 3).
 
-### Assumptions
+### Confirmed decisions
 
-Galat ho to pehle inhe badlein, kyunki baaki plan inhi par tika hai.
+- **Market:** Sirf India.
+- **Artifacts:** Naye bane handmade decor pieces, antiques nahi.
+- **Production:** Crochet aur artifacts, dono hum khud banate hain.
 
-| # | Assumption | Agar galat ho to kya badlega |
-|---|---|---|
-| 1 | Seller aur customers India mein hain | Payments, tax aur shipping sections |
-| 2 | "Artifacts" = naye bane handmade decor pieces (brass, wood, clay, wall art), **antiques nahi** | Licence aur provenance process lagega |
-| 3 | Shuruaat 1–3 logon ki team se, limited stock | Inventory aur capacity plan |
-| 4 | Ek hi brand dono categories cover karega | Do alag stores, lagbhag double kharcha |
+### Baaki assumptions
+
+| Assumption | Agar galat ho to kya badlega |
+|---|---|
+| Shuruaat 1–3 logon ki team se, limited stock | Inventory aur capacity plan |
+| Ek hi brand dono categories cover karega | Do alag stores, lagbhag double kharcha |
 
 ## 2. Business foundation
 
@@ -44,13 +46,13 @@ Crochet aur artifacts ko ek saath jodne wali line honi chahiye, warna store rand
 
 ### 2.3 Stock model
 
-Crochet mein asli limit banane ka time hai, demand nahi. Isliye:
+Sab kuch khud banate hain, isliye asli limit banane ka time hai. Ye crochet aur artifacts dono par lagu hai:
 
 - **Ready to ship:** Best-sellers ke 3–5 pieces, 1–2 din mein dispatch.
 - **Made to order:** Product page par clear lead time (jaise 7–10 din) aur hafte ki order limit.
 - **One of a kind:** Quantity 1, "Continue selling when out of stock" off.
 
-Formula: `hafte ki capacity = crochet ke available ghante ÷ per piece average ghante`. Iska 80% hi bechein.
+Formula: `hafte ki capacity = banane ke available ghante ÷ per piece average ghante`. Iska 80% hi bechein. Crochet aur artifacts ki capacity alag nikaalein, aur packing, photos aur customer replies ka time pehle ghata dein.
 
 ### 2.4 Pricing
 
@@ -98,14 +100,14 @@ Labour ko zero mat maaniye. Agar is formula ki price market mein nahi bikti, to 
 - **Exemption:** Development Commissioner (Handicrafts) ke paas registered artisans ke banaye aur beche gaye toys. Sirf MSME/Udyam registration se ye chhoot nahi milti.
 - June 2026 ka Transition Facilitation Order companies ke liye permission route hai; isme artisan ke liye nayi chhoot nahi mili.
 
-**Action:** Artisan registration (Pehchan card) ke liye apply karein, aur confirm karein ki crochet toys aur aapka selling model isme aata hai. Tab tak toys list na karein. Sirf "decor only" likh dena safe raasta nahi hai agar product saaf taur par bachchon ka toy hai.
+**Action:** Hum khud banate aur bechte hain, isliye ye exemption hamare liye sabse seedha raasta ho sakta hai, lekin khud banana akela kaafi nahi hai; registration zaroori hai. Artisan registration (Pehchan card) ke liye apply karein, aur confirm karein ki crochet toys, har maker aur apni website se selling isme aati hai. Tab tak toys list na karein. Sirf "decor only" likh dena safe raasta nahi hai agar product saaf taur par bachchon ka toy hai.
 
 ### 3.3 Artifacts
 
 - **100 saal ya usse purani** cheezein antiquity ho sakti hain. Inhe bechne ke business ke liye licence chahiye, aur private export mana hai (Antiquities and Art Treasures Act, 1972).
-- Sirf naye bane pieces lein aur supplier se bill + banne ka saal/declaration rakhein.
+- Hamare pieces naye aur khud ke banaye hain, isliye ye licence lagna nahi chahiye. Saboot ke liye har piece ka SKU, banne ki date, making photos aur raw material ke bills rakhein.
 - Listing mein "antique" na likhein; "antique finish" ya "vintage-inspired" likhein.
-- Ivory, wildlife products, coral, protected wood jaisi cheezein bilkul na lein.
+- Ivory, wildlife products, coral, protected wood jaisa raw material bilkul na lein.
 
 ### 3.4 Baaki checklist
 
@@ -257,7 +259,7 @@ Defective ya galat item par refund/replacement hamesha dein, chahe category koi 
 | Hafta | Kaam | Poora kab maana jaaye |
 |---|---|---|
 | 1 | Brand name, assumptions final, CA se baat, artisan registration ki jaankari | Name + domain final, CA ke sawaal bheje |
-| 2 | Business/GST documents, bank account, supplier list, costing sheet | 20+ products ki price ready |
+| 2 | Business/GST documents, bank account, raw material vendors, costing sheet | 20+ products ki price ready |
 | 3 | Stock banana, packaging samples, Shopify account | Store settings complete |
 | 4 | Photography, Razorpay KYC, social media start | 10+ products ki photos ready |
 | 5 | Theme, collections, policies, product pages | Poora store password ke peeche |
@@ -304,7 +306,7 @@ Shopify ke alawa sab planning estimates hain, quotes nahi.
 **Compliance**
 - [ ] CA se GST/HSN likhit confirmation
 - [ ] Koi toy list nahi, jab tak BIS exemption clear nahi
-- [ ] Artifacts ke supplier bills aur declarations file mein
+- [ ] Artifacts ke making records aur raw material bills file mein
 
 ## 11. Launch ke baad: numbers aur decisions
 
@@ -329,7 +331,7 @@ Ye targets starting point hain; 60 din ke apne data se badlein.
 | Risk | Asar | Bachaav |
 |---|---|---|
 | Bina clearance soft toys bechna | Legal action, stock block | Hold, artisan registration |
-| Purana artifact galti se bechna | Licence violation | Supplier declaration, sirf naye pieces |
+| Maker beemar ya busy ho | Orders ruk jaana | Ready stock buffer, lead time badhana, made-to-order pause |
 | Demand capacity se zyada | Late orders, kharab reviews | Weekly limit, lead time |
 | COD returns | Double shipping loss | Limits + confirmation |
 | Transit mein damage | Refund cost | Drop test, double box |
@@ -337,7 +339,7 @@ Ye targets starting point hain; 60 din ke apne data se badlein.
 
 ## 13. Abhi ke next steps
 
-1. Section 1 ke chaar assumptions confirm karein.
+1. Har product ka banane ka time naapein; pricing aur capacity dono isi se niklenge.
 2. 3 brand names shortlist karke domain aur trademark check karein.
 3. CA ko Section 3.1 ke teen sawaal bhejein.
 4. 20 products ki list Section 2.4 ke formula se price karein.
