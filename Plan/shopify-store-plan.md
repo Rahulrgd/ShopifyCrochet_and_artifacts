@@ -5,10 +5,10 @@ _Last updated: 26 December 2026. Prices aur rules isi date ke aas-paas check kiy
 ## 1. Summary
 
 - **Kya bana rahe hain:** Ek Shopify store jo India mein handmade crochet products aur decor artifacts bechega.
-- **Launch size:** 20–25 products, do main categories, sirf India shipping.
+- **Launch size:** Pehle 10–12 products, phir 20–25 tak; do main categories, sirf India shipping.
 - **Platform:** Shopify Basic, free theme, 4–5 apps se zyada nahi.
 - **Payments:** Razorpay (UPI, cards, netbanking) + limited COD.
-- **Timeline:** Lagbhag 8 hafte, part-time kaam maan kar.
+- **Timeline:** 12 hafte, ek person ke roz 45 min (Mon–Fri) ke hisaab se. Launch target 17 March 2027. Dekhein [timeline.md](timeline.md).
 - **Sabse bada risk:** Compliance. Crochet soft toys par BIS rules lagte hain aur 100+ saal purani cheezon par antiquities law. Dono ko launch se pehle clear karna hai (Section 3).
 
 ### Confirmed decisions
@@ -254,7 +254,9 @@ Defective ya galat item par refund/replacement hamesha dein, chahe category koi 
 
 **Tracking:** GA4, Meta Pixel, Search Console, Pinterest tag. Launch se pehle test order se verify karein.
 
-## 8. Timeline (8 hafte)
+## 8. Timeline
+
+> **Follow karne wali timeline [timeline.md](timeline.md) hai** (12 hafte, roz 45 min). Neeche wala 8 hafte ka version sirf reference hai, jab zyada time ya log available hon.
 
 | Hafta | Kaam | Poora kab maana jaaye |
 |---|---|---|
